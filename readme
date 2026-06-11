@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BMI Calculator
 
 A simple and responsive BMI (Body Mass Index) Calculator built using HTML, CSS, and JavaScript.
@@ -50,3 +51,6 @@ BMI-Calculator/
 ## 👨‍💻 Author
 
 Abhinay yadav
+=======
+# BMI Calculator
+>>>>>>> a7142421b5f0f656efa1503cc44d7ed2532d81a4
