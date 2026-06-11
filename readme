@@ -1,0 +1,52 @@
+# BMI Calculator
+
+A simple and responsive BMI (Body Mass Index) Calculator built using HTML, CSS, and JavaScript.
+
+## 🚀 Features
+
+- Calculate BMI based on height and weight
+- Instant result display
+- BMI category indication
+- Clean and responsive user interface
+- Easy to use
+
+## 🛠️ Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+
+## 📖 How to Use
+
+1. Enter your height 
+2. Enter your weight 
+3. Click the *Calculate* button.
+4. View your BMI value and category.
+
+## 📊 BMI Categories
+
+| BMI Range | Category |
+|------------|-----------|
+| Below 18.6 | Underweight |
+| 18.6 - 24.9 | Normal Weight |
+| Greater than 24.9  | Overweight |
+
+## 📁 Project Structure
+
+
+BMI-Calculator/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+
+## 🎯 Future Improvements
+
+- Add BMI category guide 
+- Underwight, Normal Range, Overweight
+
+## 👨‍💻 Author
+
+Abhinay yadav
